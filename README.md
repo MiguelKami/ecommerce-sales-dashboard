@@ -45,22 +45,6 @@ python-dotenv
 
 ---
 
-## Project Structure
-
-EcommerceDashboard
-│
-├── app
-│ ├── main.py
-│ ├── db_connection.py
-│ └── queries.py
-│
-├── .env
-├── .gitignore
-├── requirements.txt
-└── README.md
-
----
-
 ## Setup Instructions
 
 ### 1 Install Dependencies
